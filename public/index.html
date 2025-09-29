@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fun Friday Group — Chat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="phone">
+    <header class="topbar">
+      <button class="back">←</button>
+      <div class="title">
+        <img class="group-avatar" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='44' height='44'><rect width='44' height='44' rx='22' fill='%23c43a2a'/></svg>" alt="avatar">
+        <div>
+          <div class="group-name">Fun Friday Group</div>
+          <div class="group-sub">Anonymously Chat group_With_Anonymous ON</div>
+        </div>
+      </div>
+      <div class="incognito">🕶️</div>
+    </header>
+
+    <main id="messages" class="messages"></main>
+
+    <div class="anonymous-banner">
+      <div class="incog-icon">🕶️</div>
+      <div>Now you're appearing as <strong>Anonymous</strong>!</div>
+      <label class="switch"><input id="toggleAnon" type="checkbox" checked><span class="slider"></span></label>
+    </div>
+
+    <footer class="composer">
+      <input id="messageInput" placeholder="Type a message ..." />
+      <button id="sendBtn" class="send">➤</button>
+    </footer>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
